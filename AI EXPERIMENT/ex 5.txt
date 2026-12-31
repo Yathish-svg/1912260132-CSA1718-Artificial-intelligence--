@@ -1,0 +1,29 @@
+# Experiment 5: Vacuum Cleaner Problem
+
+rooms = {
+    "A": "Dirty",
+    "B": "Dirty",
+    "C": "Clean",
+    "D": "Dirty"
+}
+
+position = "A"
+
+print("Initial Room Status:")
+print(rooms)
+
+for room in rooms:
+    position = room
+
+    print("\nVacuum cleaner is in Room", position)
+
+    if rooms[position] == "Dirty":
+        rooms[position] = "Clean"
+        print("Room", position, "has been cleaned.")
+    else:
+        print("Room", position, "is already clean.")
+
+print("\nFinal Room Status:")
+print(rooms)
+
+print("\nAll rooms are clean!")
